@@ -1,4 +1,4 @@
-* version 3.12.1 - 2026-06-29
+* version 3.12.1 - 2026-12-22
     * Fix: Leaflet's marker icons didn't load
     * Test suite: pin playwrite-test until we can figure out the "Using Yarn PnP with Vite is discouraged" warning
     * Switch Yarn from PnP to the node-modules linker, resolving the "Using Yarn PnP with Vite is discouraged" warning
